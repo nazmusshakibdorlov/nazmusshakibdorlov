@@ -1,5 +1,5 @@
 
-# Hi, I'm Nazmus Shakib Dorlov 👋
+# Hi, I'm Nusmus Shakib Dorlov 👋
 
 ### MSc Artificial Intelligence Student | Machine Learning | AI Research
 
