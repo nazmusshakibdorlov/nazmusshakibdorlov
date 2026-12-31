@@ -41,7 +41,7 @@ A comparative machine-learning study investigating customer subscription predict
 - Developed an interactive Streamlit application
 
 **Project links:**
-- [GitHub Repository](https://github.com/YOUR_USERNAME/bank-marketing-subscription-prediction)
+- [GitHub Repository](https://github.com/nazmusshakibdorlov/bank-marketing-subscription-prediction)
 - [Live Application](https://bank-marketing-subscription-prediction-wb7qyepyvfhkhmri4er8st.streamlit.app/)
 - [Hugging Face Model](https://huggingface.co/Nusmusshakibdorlov/bank-marketing-subscription-prediction)
 
